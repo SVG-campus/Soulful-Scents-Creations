@@ -18,6 +18,14 @@ import whiteBicycle from "@assets/2025-09-12_15-29-00_475_1771128676142.jpeg";
 import valentinesCandle from "@assets/2026-02-11_11-39-11_142_1771128710679.jpeg";
 import whiteRoseGlass from "@assets/2025-08-09_15-35-53_000_1771128669428.png";
 import heartCandle from "@assets/2025-08-09_15-35-04_000_1771128698139.png";
+import pinkBlueRoseSnow from "@assets/2026-01-04_19-55-05_000_1771129224538.jpeg";
+import whiteFlowerGlass from "@assets/2025-08-09_15-36-31_000_1771129226171.png";
+import dogFigurine from "@assets/2025-09-10_15-34-42_000_1771129242838.png";
+import redSantaHat from "@assets/2026-01-14_14-32-02_000_1771129245061.png";
+import roseCake from "@assets/2026-01-06_16-04-20_000_1771129246802.png";
+import twoToneFlower from "@assets/2025-08-09_15-37-09_000_1771129249637.png";
+import dragonEgg2 from "@assets/2025-07-22_17-54-31_836_1771129254157.jpeg";
+import giftBoxCandle from "@assets/2025-07-29_02-33-53_000_1771129256018.png";
 
 export interface GalleryItem {
   src: string;
@@ -55,4 +63,12 @@ export const allGalleryItems: GalleryItem[] = [
   { src: whiteRoseGlass, title: "Rosa Blanca en Copa", category: "Elegante" },
   { src: heartCandle, title: "Vela Corazon", category: "Amor" },
   { src: giftWrapped, title: "Vela Envuelta para Regalo", category: "Regalos" },
+  { src: pinkBlueRoseSnow, title: "Rosa Azul en Nieve", category: "Arreglos" },
+  { src: whiteFlowerGlass, title: "Flor Blanca en Copa", category: "Elegante" },
+  { src: dogFigurine, title: "Perrito Figurilla", category: "Figurillas" },
+  { src: redSantaHat, title: "Gorro de Santa Rojo", category: "Navidad" },
+  { src: roseCake, title: "Pastel de Rosas", category: "Celebraciones" },
+  { src: twoToneFlower, title: "Vela Bicolor con Flor", category: "Arreglos" },
+  { src: dragonEgg2, title: "Dragon en Huevo Rosa", category: "Figurillas" },
+  { src: giftBoxCandle, title: "Vela Suculenta en Caja", category: "Regalos" },
 ];

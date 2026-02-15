@@ -1,0 +1,520 @@
+PageSpeed Insights logo
+PageSpeed Insights
+This site uses cookies from Google to deliver its services and to analyze traffic.
+Report from Feb 14, 2026, 8:18:06 PM
+https://aromasforthesoul.com/
+Enter a valid URL
+
+
+smartphone
+Mobile
+
+computer
+Desktop
+
+Discover what your real users are experiencing
+No Data
+
+Diagnose performance issues
+88
+Performance
+91
+Accessibility
+100
+Best Practices
+92
+SEO
+88
+FCP
++9
+LCP
++14
+TBT
++30
+CLS
++25
+SI
++10
+Performance
+Values are estimated and may vary. The performance score is calculated directly from these metrics.See calculator.
+0–49
+50–89
+90–100
+Final Screenshot
+
+Metrics
+Expand view
+First Contentful Paint
+0.9 s
+Largest Contentful Paint
+2.2 s
+Total Blocking Time
+20 ms
+Cumulative Layout Shift
+0
+Speed Index
+0.9 s
+Captured at Feb 14, 2026, 8:18 PM PST
+Emulated Desktop with Lighthouse 13.0.1
+Single page session
+Initial page load
+Custom throttling
+Using HeadlessChromium 144.0.7559.132 with lr
+View Treemap
+Screenshot
+Screenshot
+Screenshot
+Screenshot
+Screenshot
+Screenshot
+Screenshot
+Screenshot
+Show audits relevant to:
+
+All
+
+FCP
+
+LCP
+
+TBT
+
+CLS
+Insights
+Improve image delivery Est savings of 12,717 KiB
+Reducing the download time of images can improve the perceived load time of the page and LCP. Learn more about optimizing image sizeLCPFCPUnscored
+URL
+Resource Size
+Est Savings
+aromasforthesoul.com 1st party
+13,051.8 KiB	12,717.2 KiB
+Altar Sagrado
+<img src="/images/gallery-7.png" alt="Altar Sagrado" class="w-full h-full object-cover transition-transform duration-500 group-hover:s…" loading="lazy">
+/images/gallery-7.png(aromasforthesoul.com)
+1,627.7 KiB
+1,607.9 KiB
+Using a modern image format (WebP, AVIF) or increasing the image compression could improve this image's download size.
+1,453.6 KiB
+This image file is larger than it needs to be (896x1194) for its displayed dimensions (292x417). Use responsive images to reduce the image download size.
+1,442.4 KiB
+Centro de Mesa Nupcial
+<img src="/images/gallery-5.png" alt="Centro de Mesa Nupcial" class="w-full h-full object-cover transition-transform duration-500 group-hover:s…" loading="lazy">
+/images/gallery-5.png(aromasforthesoul.com)
+1,559.8 KiB
+1,539.9 KiB
+Using a modern image format (WebP, AVIF) or increasing the image compression could improve this image's download size.
+1,385.6 KiB
+This image file is larger than it needs to be (896x1194) for its displayed dimensions (292x417). Use responsive images to reduce the image download size.
+1,382.2 KiB
+Bouquet de Girasoles
+<img src="/images/gallery-4.png" alt="Bouquet de Girasoles" class="w-full h-full object-cover transition-transform duration-500 group-hover:s…" loading="lazy">
+/images/gallery-4.png(aromasforthesoul.com)
+1,538.1 KiB
+1,518.3 KiB
+Using a modern image format (WebP, AVIF) or increasing the image compression could improve this image's download size.
+1,363.9 KiB
+This image file is larger than it needs to be (896x1194) for its displayed dimensions (292x417). Use responsive images to reduce the image download size.
+1,363.0 KiB
+Catrina Dia de Muertos
+<img src="/images/gallery-3.png" alt="Catrina Dia de Muertos" class="w-full h-full object-cover transition-transform duration-500 group-hover:s…" loading="lazy">
+/images/gallery-3.png(aromasforthesoul.com)
+1,488.8 KiB
+1,469.0 KiB
+Using a modern image format (WebP, AVIF) or increasing the image compression could improve this image's download size.
+1,314.7 KiB
+This image file is larger than it needs to be (896x1194) for its displayed dimensions (292x417). Use responsive images to reduce the image download size.
+1,319.3 KiB
+Virgen de Guadalupe
+<img src="/images/gallery-6.png" alt="Virgen de Guadalupe" class="w-full h-full object-cover transition-transform duration-500 group-hover:s…" loading="lazy">
+/images/gallery-6.png(aromasforthesoul.com)
+1,460.9 KiB
+1,441.1 KiB
+Using a modern image format (WebP, AVIF) or increasing the image compression could improve this image's download size.
+1,286.8 KiB
+This image file is larger than it needs to be (896x1194) for its displayed dimensions (292x417). Use responsive images to reduce the image download size.
+1,294.6 KiB
+Ramo de Rosas Rojas
+<img src="/images/gallery-2.png" alt="Ramo de Rosas Rojas" class="w-full h-full object-cover transition-transform duration-500 group-hover:s…" loading="lazy">
+/images/gallery-2.png(aromasforthesoul.com)
+1,420.7 KiB
+1,400.8 KiB
+Using a modern image format (WebP, AVIF) or increasing the image compression could improve this image's download size.
+1,246.5 KiB
+This image file is larger than it needs to be (896x1194) for its displayed dimensions (292x417). Use responsive images to reduce the image download size.
+1,258.9 KiB
+Bouquet de Lavanda
+<img src="/images/gallery-8.png" alt="Bouquet de Lavanda" class="w-full h-full object-cover transition-transform duration-500 group-hover:s…" loading="lazy">
+/images/gallery-8.png(aromasforthesoul.com)
+1,372.1 KiB
+1,352.3 KiB
+Using a modern image format (WebP, AVIF) or increasing the image compression could improve this image's download size.
+1,198.0 KiB
+This image file is larger than it needs to be (896x1194) for its displayed dimensions (292x417). Use responsive images to reduce the image download size.
+1,215.9 KiB
+Angel Guardian
+<img src="/images/gallery-1.png" alt="Angel Guardian" class="w-full h-full object-cover transition-transform duration-500 group-hover:s…" loading="lazy">
+/images/gallery-1.png(aromasforthesoul.com)
+1,245.1 KiB
+1,225.2 KiB
+Using a modern image format (WebP, AVIF) or increasing the image compression could improve this image's download size.
+1,070.9 KiB
+This image file is larger than it needs to be (896x1194) for its displayed dimensions (292x417). Use responsive images to reduce the image download size.
+1,103.3 KiB
+div#root > div.min-h-screen > section.relative > div.absolute
+<div class="absolute inset-0 bg-cover bg-center bg-no-repeat" style="background-image: url(&quot;/images/hero-candle.png&quot;);">
+/images/hero-candle.png(aromasforthesoul.com)
+1,338.7 KiB
+1,162.7 KiB
+Using a modern image format (WebP, AVIF) or increasing the image compression could improve this image's download size.
+1,162.7 KiB
+Render blocking requests Est savings of 170 ms
+Requests are blocking the page's initial render, which may delay LCP. Deferring or inlining can move these network requests out of the critical path.LCPFCPUnscored
+URL
+Transfer Size
+Duration
+aromasforthesoul.com 1st party
+74.7 KiB	270 ms
+/assets/index-DQV9GSHO.css(aromasforthesoul.com)
+74.7 KiB
+270 ms
+replit-cdn.com
+6.6 KiB	210 ms
+/replit-pill/replit-pill.global.js(replit-cdn.com)
+6.6 KiB
+210 ms
+Google Fonts cdn 
+2.9 KiB	200 ms
+/css2?family=…(fonts.googleapis.com)
+2.9 KiB
+200 ms
+Network dependency tree
+Avoid chaining critical requests by reducing the length of chains, reducing the download size of resources, or deferring the download of unnecessary resources to improve page load.LCPUnscored
+Maximum critical path latency: 365 ms
+Initial Navigation
+https://aromasforthesoul.com - 93 ms, 2.47 KiB
+/css2?family=…(fonts.googleapis.com) - 98 ms, 2.86 KiB
+…v37/0QIhMX1D_….woff2(fonts.gstatic.com) - 365 ms, 40.49 KiB
+…v37/0QIvMX1D_….woff2(fonts.gstatic.com) - 364 ms, 37.70 KiB
+…v40/nuFkD-vYS….woff2(fonts.gstatic.com) - 365 ms, 38.77 KiB
+…v40/nuFiD-vYS….woff2(fonts.gstatic.com) - 365 ms, 38.35 KiB
+/assets/index-Co20k0FJ.js(aromasforthesoul.com) - 206 ms, 523.36 KiB
+/assets/index-DQV9GSHO.css(aromasforthesoul.com) - 152 ms, 74.72 KiB
+/replit-pill/replit-pill.global.js(replit-cdn.com) - 115 ms, 6.61 KiB
+Preconnected origins
+preconnect hints help the browser establish a connection earlier in the page load, saving time when the first request for that origin is made. The following are the origins that the page preconnected to.
+Origin
+Source
+https://fonts.googleapis.com/
+head > link
+<link rel="preconnect" href="https://fonts.googleapis.com">
+https://fonts.gstatic.com/
+head > link
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+Preconnect candidates
+Add preconnect hints to your most important origins, but try to use no more than 4.
+No additional origins are good candidates for preconnecting
+Use efficient cache lifetimes Est savings of 5 KiB
+A long cache lifetime can speed up repeat visits to your page. Learn more about caching.LCPFCPUnscored
+Request
+Cache TTL
+Transfer Size
+replit-cdn.com
+7 KiB
+/replit-pill/replit-pill.global.js(replit-cdn.com)
+1h
+7 KiB
+Layout shift culprits
+Layout shifts occur when elements move absent any user interaction. Investigate the causes of layout shifts, such as elements being added, removed, or their fonts changing as the page loads.CLSUnscored
+Element
+Layout shift score
+Total
+0.000
+Made with Replit
+<div id="replit-pill">
+0.000
+…v37/0QIvMX1D_….woff2(fonts.gstatic.com)
+Web font
+…v40/nuFiD-vYS….woff2(fonts.gstatic.com)
+Web font
+…v40/nuFkD-vYS….woff2(fonts.gstatic.com)
+Web font
+…v37/0QIhMX1D_….woff2(fonts.gstatic.com)
+Web font
+LCP breakdown
+Each subpart has specific improvement strategies. Ideally, most of the LCP time should be spent on loading the resources, not within delays.LCPUnscored
+Subpart
+Duration
+Time to first byte
+0 ms
+Element render delay
+1,640 ms
+Aromas for the Soul
+<h1 class="font-serif text-4xl sm:text-5xl md:text-7xl font-bold text-white leading-t…" data-testid="text-hero-title" style="opacity: 1; transform: none;">
+3rd parties
+3rd party code can significantly impact load performance. Reduce and defer loading of 3rd party code to prioritize your page's content.Unscored
+3rd party
+Transfer size
+Main thread time
+replit-cdn.com
+7 KiB	4 ms
+/replit-pill/replit-pill.global.js(replit-cdn.com)
+7 KiB
+4 ms
+Google Fonts cdn 
+158 KiB	0 ms
+…v37/0QIhMX1D_….woff2(fonts.gstatic.com)
+40 KiB
+0 ms
+…v40/nuFkD-vYS….woff2(fonts.gstatic.com)
+39 KiB
+0 ms
+…v40/nuFiD-vYS….woff2(fonts.gstatic.com)
+38 KiB
+0 ms
+…v37/0QIvMX1D_….woff2(fonts.gstatic.com)
+38 KiB
+0 ms
+/css2?family=…(fonts.googleapis.com)
+3 KiB
+0 ms
+These insights are also available in the Chrome DevTools Performance Panel - record a trace to view more detailed information.
+Diagnostics
+Reduce unused JavaScript Est savings of 275 KiB
+Reduce unused JavaScript and defer loading scripts until they are required to decrease bytes consumed by network activity. Learn how to reduce unused JavaScript.LCPFCPUnscored
+URL
+Transfer Size
+Est Savings
+aromasforthesoul.com 1st party
+522.9 KiB	274.9 KiB
+/assets/index-Co20k0FJ.js(aromasforthesoul.com)
+522.9 KiB
+274.9 KiB
+Reduce unused CSS Est savings of 56 KiB
+Reduce unused rules from stylesheets and defer CSS not used for above-the-fold content to decrease bytes consumed by network activity. Learn how to reduce unused CSS.LCPFCPUnscored
+URL
+Transfer Size
+Est Savings
+aromasforthesoul.com 1st party
+74.2 KiB	56.2 KiB
+/assets/index-DQV9GSHO.css(aromasforthesoul.com)
+74.2 KiB
+56.2 KiB
+Avoid enormous network payloads Total size was 13,821 KiB
+Large network payloads cost users real money and are highly correlated with long load times. Learn how to reduce payload sizes.Unscored
+URL
+Transfer Size
+aromasforthesoul.com 1st party
+13,579.3 KiB
+/images/gallery-7.png(aromasforthesoul.com)
+1,628.2 KiB
+/images/gallery-5.png(aromasforthesoul.com)
+1,560.2 KiB
+/images/gallery-4.png(aromasforthesoul.com)
+1,538.5 KiB
+/images/gallery-3.png(aromasforthesoul.com)
+1,489.3 KiB
+/images/gallery-6.png(aromasforthesoul.com)
+1,461.4 KiB
+/images/gallery-2.png(aromasforthesoul.com)
+1,421.1 KiB
+/images/gallery-8.png(aromasforthesoul.com)
+1,372.6 KiB
+/images/hero-candle.png(aromasforthesoul.com)
+1,339.1 KiB
+/images/gallery-1.png(aromasforthesoul.com)
+1,245.5 KiB
+/assets/index-Co20k0FJ.js(aromasforthesoul.com)
+523.4 KiB
+Avoid long main-thread tasks 1 long task found
+Lists the longest tasks on the main thread, useful for identifying worst contributors to input delay. Learn how to avoid long main-thread tasksTBTUnscored
+URL
+Start Time
+Duration
+aromasforthesoul.com 1st party
+73 ms
+/assets/index-Co20k0FJ.js(aromasforthesoul.com)
+1,077 ms
+73 ms
+More information about the performance of your application. These numbers don't directly affect the Performance score.
+Passed audits (16)
+Show
+91
+Accessibility
+These checks highlight opportunities to improve the accessibility of your web app. Automatic detection can only detect a subset of issues and does not guarantee the accessibility of your web app, so manual testing is also encouraged.
+Best practices
+[user-scalable="no"] is used in the <meta name="viewport"> element or the [maximum-scale] attribute is less than 5.
+Disabling zooming is problematic for users with low vision who rely on screen magnification to properly see the contents of a web page. Learn more about the viewport meta tag.
+Failing Elements
+head > meta
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1">
+These items highlight common accessibility best practices.
+Contrast
+Background and foreground colors do not have a sufficient contrast ratio.
+Low-contrast text is difficult or impossible for many users to read. Learn how to provide sufficient color contrast.
+Failing Elements
+© 2026 Aromas for the Soul. Todos los derechos reservados.
+<p class="text-background/40 text-xs font-sans">
+Aromas for the Soul Esculpiendo Luz para el Espiritu. Velas artesanales person…
+<footer class="bg-foreground py-12 sm:py-16" data-testid="footer">
+aromasforthesoul.com
+<p class="text-background/40 text-xs font-sans">
+Aromas for the Soul Esculpiendo Luz para el Espiritu. Velas artesanales person…
+<footer class="bg-foreground py-12 sm:py-16" data-testid="footer">
+These are opportunities to improve the legibility of your content.
+Additional items to manually check (10)
+Show
+These items address areas which an automated testing tool cannot cover. Learn more in our guide on conducting an accessibility review.
+Passed audits (22)
+Show
+Not applicable (36)
+Show
+100
+Best Practices
+Trust and Safety
+Ensure CSP is effective against XSS attacks
+A strong Content Security Policy (CSP) significantly reduces the risk of cross-site scripting (XSS) attacks. Learn how to use a CSP to prevent XSSUnscored
+Description
+Directive
+Severity
+No CSP found in enforcement mode
+High
+Use a strong HSTS policy
+Deployment of the HSTS header significantly reduces the risk of downgrading HTTP connections and eavesdropping attacks. A rollout in stages, starting with a low max-age is recommended. Learn more about using a strong HSTS policy.Unscored
+Description
+Directive
+Severity
+No `preload` directive found
+preload
+Medium
+Ensure proper origin isolation with COOP
+The Cross-Origin-Opener-Policy (COOP) can be used to isolate the top-level window from other documents such as pop-ups. Learn more about deploying the COOP header.Unscored
+Description
+Directive
+Severity
+No COOP header found
+High
+Mitigate clickjacking with XFO or CSP
+The X-Frame-Options (XFO) header or the frame-ancestors directive in the Content-Security-Policy (CSP) header control where a page can be embedded. These can mitigate clickjacking attacks by blocking some or all sites from embedding the page. Learn more about mitigating clickjacking.Unscored
+Description
+Severity
+No frame control policy found
+High
+Mitigate DOM-based XSS with Trusted Types
+The require-trusted-types-for directive in the Content-Security-Policy (CSP) header instructs user agents to control the data passed to DOM XSS sink functions. Learn more about mitigating DOM-based XSS with Trusted Types.Unscored
+Description
+Severity
+No `Content-Security-Policy` header with Trusted Types directive found
+High
+General
+Missing source maps for large first-party JavaScript
+Passed audits (12)
+Show
+Not applicable (2)
+Show
+92
+SEO
+These checks ensure that your page is following basic search engine optimization advice. There are many additional factors Lighthouse does not score here that may affect your search ranking, including performance on Core Web Vitals. Learn more about Google Search Essentials.
+Crawling and Indexing
+robots.txt is not valid 23 errors found
+If your robots.txt file is malformed, crawlers may not be able to understand how you want your website to be crawled or indexed. Learn more about robots.txt.
+Line #
+Content
+Error
+1
+<!DOCTYPE html>
+Syntax not understood
+2
+<html lang="es">
+Syntax not understood
+3
+<head>
+Syntax not understood
+4
+<meta charset="UTF-8" />
+Syntax not understood
+5
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1" />
+Syntax not understood
+6
+<title>Aromas for the Soul | Velas Artesanales Personalizadas</title>
+Syntax not understood
+7
+<meta name="description" content="Aromas for the Soul - Esculpiendo Luz para el Espiritu. Velas artesanales personalizadas, arreglos florales escultoricos y figurillas de cera. Custom sculptural candle arrangements and figurines." />
+Syntax not understood
+8
+<meta property="og:title" content="Aromas for the Soul | Velas Artesanales" />
+Unknown directive
+9
+<meta property="og:description" content="Esculpiendo Luz para el Espiritu. Arreglos florales escultoricos y figurillas de cera personalizadas." />
+Unknown directive
+10
+<meta property="og:type" content="website" />
+Unknown directive
+11
+<meta property="og:url" content="https://aromasforthesoul.com" />
+Unknown directive
+12
+<meta property="og:image" content="https://aromasforthesoul.com/images/hero-candle.png" />
+Unknown directive
+13
+<link rel="icon" type="image/png" href="/favicon.png" />
+Syntax not understood
+14
+<link rel="preconnect" href="https://fonts.googleapis.com">
+Unknown directive
+15
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+Unknown directive
+16
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Lora:ital,wght@0,400..700;1,400..700&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
+Unknown directive
+17
+<script type="module" crossorigin src="/assets/index-Co20k0FJ.js"></script>
+Syntax not understood
+18
+<link rel="stylesheet" crossorigin href="/assets/index-DQV9GSHO.css">
+Syntax not understood
+19
+</head>
+Syntax not understood
+20
+<body>
+Syntax not understood
+21
+<div id="root"></div>
+Syntax not understood
+22
+<script src="https://replit-cdn.com/replit-pill/replit-pill.global.js" data-referral-code="e7285uvlah7h" data-repl-id="43323979-727c-43b3-944e-0a7a0178771c"></script></body>
+Unknown directive
+23
+</html>
+Syntax not understood
+To appear in search results, crawlers need access to your app.
+Additional items to manually check (1)
+Hide
+Structured data is valid
+Run these additional validators on your site to check additional SEO best practices.
+Passed audits (8)
+Show
+Not applicable (1)
+Show
+More on PageSpeed Insights
+What's new
+Documentation
+Learn about Web Performance
+Ask questions on Stack Overflow
+Mailing list
+Related Content
+Updates
+Web Fundamentals
+Case Studies
+Podcasts
+Connect
+Twitter
+Youtube
+Google Developers Logo
+Chrome
+Firebase
+All products
+Terms and Privacy Policy
+For details, see the Google Developers Site Policies.
