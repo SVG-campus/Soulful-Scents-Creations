@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import { Flame, Heart, Palette, Shield } from "lucide-react";
+import { Flame, Heart, Palette } from "lucide-react";
 import { Card } from "@/components/ui/card";
 
 const features = [
@@ -17,11 +17,6 @@ const features = [
     icon: Heart,
     title: "Hecho con Alma",
     description: "Cada pieza es esculpida a mano con tecnica de Doble Vertido para lograr colores degradados unicos en cada petalo.",
-  },
-  {
-    icon: Shield,
-    title: "Resistente al Calor",
-    description: "Punto de fusion de 147.4F, ideal para cualquier clima. Resistente a roturas durante el envio.",
   },
 ];
 
@@ -54,7 +49,7 @@ export function AboutSection() {
           </p>
         </motion.div>
 
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div className="grid grid-cols-1 sm:grid-cols-3 gap-6">
           {features.map((feature, index) => (
             <motion.div
               key={feature.title}
