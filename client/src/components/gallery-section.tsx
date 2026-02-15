@@ -60,11 +60,12 @@ export function GallerySection() {
           className="text-center mb-16"
         >
           <span className="text-primary text-sm tracking-[0.25em] uppercase font-sans font-medium" data-testid="text-gallery-label">
-            Nuestras Creaciones
+            Nuestras Creaciones / Our Creations
           </span>
-          <h2 className="font-serif text-3xl sm:text-4xl md:text-5xl font-bold text-foreground mt-3 mb-6" data-testid="text-gallery-title">
+          <h2 className="font-serif text-3xl sm:text-4xl md:text-5xl font-bold text-foreground mt-3 mb-4" data-testid="text-gallery-title">
             Galeria de Arte en Cera
           </h2>
+          <p className="text-muted-foreground/60 text-sm italic font-sans mb-6">Wax Art Gallery</p>
           <p className="text-muted-foreground text-base sm:text-lg max-w-2xl mx-auto font-sans" data-testid="text-gallery-description">
             Cada pieza es unica, esculpida a mano con dedicacion y amor.
             Explora algunas de nuestras creaciones mas recientes.

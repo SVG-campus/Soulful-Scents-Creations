@@ -37,15 +37,20 @@ export function AboutSection() {
           className="text-center mb-16"
         >
           <span className="text-primary text-sm tracking-[0.25em] uppercase font-sans font-medium" data-testid="text-about-label">
-            Nuestra Esencia
+            Nuestra Esencia / Our Essence
           </span>
-          <h2 className="font-serif text-3xl sm:text-4xl md:text-5xl font-bold text-foreground mt-3 mb-6" data-testid="text-about-title">
+          <h2 className="font-serif text-3xl sm:text-4xl md:text-5xl font-bold text-foreground mt-3 mb-4" data-testid="text-about-title">
             Arte que Ilumina el Alma
           </h2>
-          <p className="text-muted-foreground text-base sm:text-lg max-w-3xl mx-auto leading-relaxed font-sans" data-testid="text-about-description">
+          <p className="text-muted-foreground/60 text-sm italic font-sans mb-6">Art that Illuminates the Soul</p>
+          <p className="text-muted-foreground text-base sm:text-lg max-w-3xl mx-auto leading-relaxed font-sans mb-4" data-testid="text-about-description">
             En Aromas for the Soul, tendemos un puente entre la escultura de alto nivel y el bienestar espiritual.
             Nos especializamos en crear piezas unicas que transforman cualquier espacio en un santuario personal.
             A diferencia de las velas industriales, nuestras creaciones son obras de arte funcionales.
+          </p>
+          <p className="text-muted-foreground/60 text-sm max-w-3xl mx-auto leading-relaxed font-sans italic">
+            At Aromas for the Soul, we bridge the gap between high-art sculpture and spiritual wellness.
+            We specialize in creating unique pieces that transform any space into a personal sanctuary.
           </p>
         </motion.div>
 

@@ -24,6 +24,14 @@ export const insertContactInquirySchema = createInsertSchema(contactInquiries).o
   email: z.string().email("Email invalido").optional().or(z.literal("")),
   phone: z.string().optional().or(z.literal("")),
   whatsapp: z.string().optional().or(z.literal("")),
+}).refine((data) => {
+  if (data.preferredContact === "email") return !!data.email && data.email.length > 0;
+  if (data.preferredContact === "phone") return !!data.phone && data.phone.length > 0;
+  if (data.preferredContact === "whatsapp") return !!data.whatsapp && data.whatsapp.length > 0;
+  return true;
+}, {
+  message: "Por favor proporciona tu informacion de contacto",
+  path: ["preferredContact"],
 });
 
 export type InsertContactInquiry = z.infer<typeof insertContactInquirySchema>;

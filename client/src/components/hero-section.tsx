@@ -24,7 +24,7 @@ export function HeroSection({ onContactClick }: HeroSectionProps) {
           <div className="flex items-center justify-center gap-2 mb-6">
             <Sparkles className="w-4 h-4 text-amber-300" />
             <span className="text-amber-200/90 text-sm tracking-[0.3em] uppercase font-sans">
-              Arquitectura Botanica en Cera
+              Botanical Architecture in Wax / Arquitectura Botanica en Cera
             </span>
             <Sparkles className="w-4 h-4 text-amber-300" />
           </div>
@@ -48,6 +48,15 @@ export function HeroSection({ onContactClick }: HeroSectionProps) {
           data-testid="text-hero-tagline"
         >
           Esculpiendo Luz para el Espiritu
+        </motion.p>
+
+        <motion.p
+          initial={{ opacity: 0, y: 30 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.8, delay: 0.65 }}
+          className="font-sans text-sm sm:text-base text-white/50 italic mb-2"
+        >
+          Sculpting Light for the Spirit
         </motion.p>
 
         <motion.p

@@ -53,11 +53,12 @@ export function ServicesSection() {
           className="text-center mb-16"
         >
           <span className="text-primary text-sm tracking-[0.25em] uppercase font-sans font-medium" data-testid="text-services-label">
-            Lo Que Ofrecemos
+            Lo Que Ofrecemos / What We Offer
           </span>
-          <h2 className="font-serif text-3xl sm:text-4xl md:text-5xl font-bold text-foreground mt-3 mb-6" data-testid="text-services-title">
+          <h2 className="font-serif text-3xl sm:text-4xl md:text-5xl font-bold text-foreground mt-3 mb-4" data-testid="text-services-title">
             Nuestros Servicios
           </h2>
+          <p className="text-muted-foreground/60 text-sm italic font-sans mb-6">Our Services</p>
           <p className="text-muted-foreground text-base sm:text-lg max-w-2xl mx-auto font-sans" data-testid="text-services-description">
             Especializados en arreglos escultoricos personalizados y figurillas de cera.
             Todo hecho a mano con materiales de la mas alta calidad.

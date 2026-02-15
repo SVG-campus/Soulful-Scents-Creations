@@ -36,6 +36,14 @@ const contactFormSchema = z.object({
   whatsapp: z.string().optional().or(z.literal("")),
   preferredContact: z.enum(["email", "phone", "whatsapp"]),
   message: z.string().min(10, "El mensaje debe tener al menos 10 caracteres"),
+}).refine((data) => {
+  if (data.preferredContact === "email") return !!data.email && data.email.length > 0;
+  if (data.preferredContact === "phone") return !!data.phone && data.phone.length > 0;
+  if (data.preferredContact === "whatsapp") return !!data.whatsapp && data.whatsapp.length > 0;
+  return true;
+}, {
+  message: "Por favor proporciona tu informacion de contacto",
+  path: ["preferredContact"],
 });
 
 type ContactFormValues = z.infer<typeof contactFormSchema>;
@@ -139,11 +147,12 @@ export function ContactSection() {
           className="text-center mb-16"
         >
           <span className="text-primary text-sm tracking-[0.25em] uppercase font-sans font-medium" data-testid="text-contact-label">
-            Contactanos
+            Contactanos / Contact Us
           </span>
-          <h2 className="font-serif text-3xl sm:text-4xl md:text-5xl font-bold text-foreground mt-3 mb-6" data-testid="text-contact-title">
+          <h2 className="font-serif text-3xl sm:text-4xl md:text-5xl font-bold text-foreground mt-3 mb-4" data-testid="text-contact-title">
             Hagamos Realidad tu Vision
           </h2>
+          <p className="text-muted-foreground/60 text-sm italic font-sans mb-6">Let's Make Your Vision a Reality</p>
           <p className="text-muted-foreground text-base sm:text-lg max-w-2xl mx-auto font-sans" data-testid="text-contact-description">
             Cuentanos que tienes en mente y te daremos una cotizacion personalizada.
             Cada pieza es unica, asi como tu.
