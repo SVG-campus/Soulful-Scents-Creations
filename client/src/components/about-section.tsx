@@ -10,8 +10,8 @@ const features = [
   },
   {
     icon: Flame,
-    title: "Cera Alquimica",
-    description: "Mezcla patentada con dureza 9/10 que mantiene la delicada curva de cada petalo mientras libera aromas terapeuticos.",
+    title: "Cera Organica",
+    description: "Solo usamos ceras organicas. 100% Soja Organica que mantiene la delicada curva de cada petalo mientras libera aromas terapeuticos.",
   },
   {
     icon: Heart,
@@ -83,19 +83,15 @@ export function AboutSection() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, margin: "-50px" }}
           transition={{ duration: 0.6, delay: 0.3 }}
-          className="mt-16 grid grid-cols-1 md:grid-cols-3 gap-8 text-center"
+          className="mt-16 grid grid-cols-1 md:grid-cols-2 gap-8 text-center max-w-2xl mx-auto"
         >
           <div data-testid="stat-formula">
-            <p className="font-serif text-3xl sm:text-4xl font-bold text-primary">48/39/13</p>
-            <p className="text-muted-foreground text-sm mt-2 font-sans">Parafina / Estearina / Soya</p>
-          </div>
-          <div data-testid="stat-hardness">
-            <p className="font-serif text-3xl sm:text-4xl font-bold text-primary">9/10</p>
-            <p className="text-muted-foreground text-sm mt-2 font-sans">Dureza de Cera</p>
+            <p className="font-serif text-3xl sm:text-4xl font-bold text-primary">100%</p>
+            <p className="text-muted-foreground text-sm mt-2 font-sans">Soja Organica</p>
           </div>
           <div data-testid="stat-temp">
-            <p className="font-serif text-3xl sm:text-4xl font-bold text-primary">147.4&#xb0;F</p>
-            <p className="text-muted-foreground text-sm mt-2 font-sans">Punto de Fusion</p>
+            <p className="font-serif text-3xl sm:text-4xl font-bold text-primary">APF</p>
+            <p className="text-muted-foreground text-sm mt-2 font-sans">(Alto Punto de Fusion)</p>
           </div>
         </motion.div>
       </div>
