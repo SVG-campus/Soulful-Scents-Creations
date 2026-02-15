@@ -1,7 +1,7 @@
 # Aromas for the Soul - Company Website
 
 ## Overview
-A beautiful bilingual (Spanish/English, primarily Spanish) landing page for "Aromas for the Soul" - a custom candle arrangement and figurine business. The site features a hero section, about section, gallery, services, and a contact form that sends emails.
+A beautiful bilingual (Spanish/English, primarily Spanish) landing page for "Aromas for the Soul" - a custom candle arrangement and figurine business based in Fremont, CA. The site features a hero section, about section, gallery with real product photos, services for all occasions, and a contact form that sends emails.
 
 ## Architecture
 - **Frontend**: React + Vite + TailwindCSS with warm luxury candle theme
@@ -11,10 +11,13 @@ A beautiful bilingual (Spanish/English, primarily Spanish) landing page for "Aro
 
 ## Key Features
 - Bilingual content (Spanish primary, English subtitles)
-- Contact form with email/phone/WhatsApp options → sends to bereglezwork@gmail.com
-- Image gallery with lightbox
+- Contact form with email/phone/WhatsApp options → sends to bere@aromasforthesoul.com
+- Real product photo gallery with lightbox (10 images)
+- Services: Bodas, Bautizos, Primeras Comuniones, Cumpleanos, Funerales, Figurillas, Custom
 - Framer Motion animations
 - Responsive design
+- Phone: (510) 750-0144
+- Location: Fremont, CA, USA
 
 ## Project Structure
 - `client/src/pages/home.tsx` - Main landing page
