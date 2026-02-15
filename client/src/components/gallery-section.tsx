@@ -1,33 +1,12 @@
 import { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
-import { X } from "lucide-react";
+import { X, ArrowRight } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import blueRose from "@assets/2026-01-08_12-52-21_000_1771124817169.png";
-import wineCandleSnow from "@assets/2026-01-04_19-53-59_000_1771124829285.png";
-import dragonEgg from "@assets/2026-02-13_20-23-20_000_1771124831782.jpeg";
-import bicycleCandle from "@assets/2026-01-08_12-51-48_000_1771124835387.jpeg";
-import wingsHeart from "@assets/2025-09-26_18-51-39_000_(2026-02-12T02_52_14.972)_1771124837551.jpeg";
-import pinkCandleSnow from "@assets/2026-01-04_19-21-59_000_1771124840054.png";
-import wingsHeartPink from "@assets/2025-09-26_18-51-39_000_1771124842316.jpeg";
-import pinkBallCandle from "@assets/2026-01-04_19-56-12_000_1771124844173.jpeg";
-import giftWrapped from "@assets/2025-10-24_19-04-39_000_1771124850639.png";
-import santaCandle from "@assets/2025-11-26_18-19-46_088_1771124852841.jpeg";
-
-const galleryItems = [
-  { src: blueRose, title: "Rosa Azul Personalizada", category: "Bautizos" },
-  { src: wingsHeartPink, title: "Corazon Alado R&M", category: "Bodas" },
-  { src: dragonEgg, title: "Dragon Escultorico", category: "Figurillas" },
-  { src: bicycleCandle, title: "Bicicleta con Flores", category: "Regalos" },
-  { src: wingsHeart, title: "Corazon Alado J&M", category: "Bodas" },
-  { src: pinkCandleSnow, title: "Copa Festiva Navidad", category: "Fiestas" },
-  { src: wineCandleSnow, title: "Copa Floral Invernal", category: "Celebraciones" },
-  { src: pinkBallCandle, title: "Copa Rosa Elegante", category: "Cumpleanos" },
-  { src: giftWrapped, title: "Vela Envuelta para Regalo", category: "Regalos" },
-  { src: santaCandle, title: "Santa Claus Navidad", category: "Navidad" },
-];
+import { Link } from "wouter";
+import { featuredGalleryItems, type GalleryItem } from "@/lib/gallery-data";
 
 export function GallerySection() {
-  const [selectedImage, setSelectedImage] = useState<typeof galleryItems[0] | null>(null);
+  const [selectedImage, setSelectedImage] = useState<GalleryItem | null>(null);
 
   return (
     <section className="py-20 sm:py-28 bg-card" data-testid="section-gallery">
@@ -52,8 +31,8 @@ export function GallerySection() {
           </p>
         </motion.div>
 
-        <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
-          {galleryItems.map((item, index) => (
+        <div className="grid grid-cols-2 md:grid-cols-3 gap-4">
+          {featuredGalleryItems.map((item, index) => (
             <motion.div
               key={item.title}
               initial={{ opacity: 0, scale: 0.95 }}
@@ -78,6 +57,21 @@ export function GallerySection() {
             </motion.div>
           ))}
         </div>
+
+        <motion.div
+          initial={{ opacity: 0, y: 20 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
+          transition={{ duration: 0.5, delay: 0.3 }}
+          className="text-center mt-10"
+        >
+          <Link href="/galeria">
+            <Button variant="outline" size="lg" className="gap-2" data-testid="button-open-full-gallery">
+              Ver Galeria Completa / View Full Gallery
+              <ArrowRight className="w-4 h-4" />
+            </Button>
+          </Link>
+        </motion.div>
       </div>
 
       <AnimatePresence>
