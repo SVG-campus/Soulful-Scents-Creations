@@ -1,0 +1,124 @@
+{
+  "colorScheme": "light",
+  "fonts": [
+    {
+      "family": "Amazon Ember",
+      "role": "body"
+    }
+  ],
+  "colors": {
+    "primary": "#027D76",
+    "accent": "#111111",
+    "background": "#FFFFFF",
+    "textPrimary": "#888888",
+    "link": "#027D76"
+  },
+  "typography": {
+    "fontFamilies": {
+      "primary": "Amazon Ember",
+      "heading": "Amazon Ember"
+    },
+    "fontStacks": {
+      "heading": [
+        "amazon_emberbold"
+      ],
+      "body": [
+        "amazon_emberregular"
+      ],
+      "paragraph": [
+        "amazon_emberregular"
+      ]
+    },
+    "fontSizes": {
+      "h1": "20px",
+      "h2": "20px",
+      "body": "14px"
+    }
+  },
+  "spacing": {
+    "baseUnit": 4,
+    "borderRadius": "0px"
+  },
+  "components": {
+    "buttonPrimary": {
+      "background": "#111111",
+      "textColor": "#FFFFFF",
+      "borderRadius": "100px",
+      "borderRadiusCorners": {
+        "topLeft": "100px",
+        "topRight": "100px",
+        "bottomRight": "100px",
+        "bottomLeft": "100px"
+      },
+      "shadow": "none"
+    },
+    "buttonSecondary": {
+      "background": "#414141",
+      "textColor": "#FFFFFF",
+      "borderRadius": "4px",
+      "borderRadiusCorners": {
+        "topLeft": "0px",
+        "topRight": "4px",
+        "bottomRight": "4px",
+        "bottomLeft": "0px"
+      },
+      "shadow": "none"
+    }
+  },
+  "images": {
+    "logo": "File saved at: attached_assets/logo.svg",
+    "favicon": null,
+    "ogImage": "https://www.amazon.com/drive/v1/nodes/mGwmLdUCSqudxbLHCuyKgQ/contentRedirection?ownerId=AXZK09ZQCJUW6&groupShareToken=V5L4khCOQA2D1uQPQsonXw.v_eUurYz9ffujlyeSVB1ZK&querySuffix=%3FviewBox%3D450%2C600",
+    "logoHref": "/photos/",
+    "logoAlt": "Amazon Photos"
+  },
+  "__llm_logo_reasoning": {
+    "selectedIndex": 0,
+    "reasoning": "Selected #0 because it is visible, located in the header, and matches the brand name 'Amazon Photos'.",
+    "confidence": 0.95,
+    "source": "llm"
+  },
+  "__llm_button_reasoning": {
+    "primary": {
+      "index": 0,
+      "text": "Go to Amazon Photos",
+      "reasoning": "Button #0 ('Go to Amazon Photos') is the primary CTA due to its action-oriented text and prominent dark background color, which stands out against the page's light theme."
+    },
+    "secondary": {
+      "index": 1,
+      "text": "Top",
+      "reasoning": "Button #1 ('Top') is selected as secondary because it has a different neutral background color and serves a supportive function."
+    },
+    "confidence": 0.9
+  },
+  "personality": {
+    "tone": "professional",
+    "energy": "medium",
+    "targetAudience": "general consumers"
+  },
+  "designSystem": {
+    "framework": "custom",
+    "componentLibrary": ""
+  },
+  "confidence": {
+    "buttons": 0.9,
+    "colors": 0.9,
+    "overall": 0.9
+  },
+  "__llm_metadata": {
+    "logoSelection": {
+      "llmCalled": true,
+      "llmSucceeded": true,
+      "finalSource": "llm",
+      "rawLogoSelection": {
+        "selectedLogoIndex": 0,
+        "selectedLogoReasoning": "Selected #0 because it is visible, located in the header, and matches the brand name 'Amazon Photos'.",
+        "confidence": 0.95
+      }
+    },
+    "buttonClassification": {
+      "llmCalled": true,
+      "llmSucceeded": true
+    }
+  }
+}
