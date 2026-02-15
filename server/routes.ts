@@ -36,7 +36,7 @@ export async function registerRoutes(
 
         await transporter.sendMail({
           from: process.env.EMAIL_USER,
-          to: "bereglezwork@gmail.com",
+          to: "bere@aromasforthesoul.com",
           subject: `Nueva consulta de ${parsed.data.name} - Aromas for the Soul`,
           html: `
             <div style="font-family: Georgia, serif; max-width: 600px; margin: 0 auto; padding: 20px;">

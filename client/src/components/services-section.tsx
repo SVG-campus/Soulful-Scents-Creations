@@ -1,40 +1,40 @@
 import { motion } from "framer-motion";
 import { Card } from "@/components/ui/card";
-import { Heart, Church, Gift, Star, Flower2, Sun } from "lucide-react";
+import { Heart, Cross, Gift, Star, Cake, Church } from "lucide-react";
 
 const services = [
   {
-    icon: Flower2,
-    title: "Arreglos Florales",
-    titleEn: "Floral Arrangements",
-    description: "Bouquets de flores hiperrealistas en cera con aromas personalizados. Rosas, girasoles, lirios y mas.",
+    icon: Church,
+    title: "Bodas",
+    titleEn: "Weddings",
+    description: "Centros de mesa, recuerdos y arreglos personalizados para hacer de tu boda un evento inolvidable.",
   },
   {
-    icon: Church,
-    title: "Centros de Mesa para Bodas",
-    titleEn: "Wedding Centerpieces",
-    description: "Centros de mesa elegantes y personalizados para hacer de tu boda un evento inolvidable.",
+    icon: Cross,
+    title: "Bautizos y Primeras Comuniones",
+    titleEn: "Baptisms & First Communions",
+    description: "Recuerdos y centros de mesa unicos para celebrar estos momentos espirituales tan importantes.",
+  },
+  {
+    icon: Cake,
+    title: "Cumpleanos y Fiestas",
+    titleEn: "Birthdays & Parties",
+    description: "Velas y arreglos personalizados para cumpleanos, baby showers, fiestas tematicas y toda celebracion.",
+  },
+  {
+    icon: Heart,
+    title: "Funerales y Memoriales",
+    titleEn: "Funerals & Memorials",
+    description: "Piezas conmemorativas llenas de amor y respeto para honrar la memoria de tus seres queridos.",
   },
   {
     icon: Star,
     title: "Figurillas Esculturicas",
     titleEn: "Sculptural Figurines",
-    description: "Angeles, santos, y figuras personalizadas esculpidas a mano con detalle extraordinario.",
-  },
-  {
-    icon: Sun,
-    title: "Altares Espirituales",
-    titleEn: "Spiritual Altars",
-    description: "Velas con aromas de Palo Santo, Copal Blanco y Cempasuchil para limpiar y armonizar tu espacio.",
+    description: "Angeles, dragones, santos y figuras personalizadas esculpidas a mano con detalle extraordinario.",
   },
   {
     icon: Gift,
-    title: "Regalos de Lujo",
-    titleEn: "Luxury Gifts",
-    description: "Sets de regalo personalizados perfectos para cumpleanos, aniversarios y ocasiones especiales.",
-  },
-  {
-    icon: Heart,
     title: "Pedidos Personalizados",
     titleEn: "Custom Orders",
     description: "Cuentanos tu vision y la haremos realidad. Cualquier forma, color, aroma y tamano que imagines.",

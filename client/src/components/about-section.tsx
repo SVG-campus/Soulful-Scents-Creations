@@ -21,7 +21,7 @@ const features = [
   {
     icon: Shield,
     title: "Resistente al Calor",
-    description: "Punto de fusion de 147.4F, ideal para el clima de Mexico y Latinoamerica. Resistente a roturas durante el envio.",
+    description: "Punto de fusion de 147.4F, ideal para cualquier clima. Resistente a roturas durante el envio.",
   },
 ];
 

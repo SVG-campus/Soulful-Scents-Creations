@@ -94,7 +94,7 @@ export function ContactSection() {
     {
       icon: Mail,
       label: "Email",
-      value: "bereglezwork@gmail.com",
+      value: "bere@aromasforthesoul.com",
     },
     {
       icon: SiWhatsapp,
@@ -102,9 +102,14 @@ export function ContactSection() {
       value: "Escribenos por WhatsApp",
     },
     {
+      icon: Phone,
+      label: "Texto / Text",
+      value: "(510) 750-0144",
+    },
+    {
       icon: MapPin,
       label: "Ubicacion",
-      value: "Mexico",
+      value: "Fremont, CA, USA",
     },
   ];
 
@@ -240,7 +245,7 @@ export function ContactSection() {
                           </FormControl>
                           <SelectContent>
                             <SelectItem value="whatsapp">WhatsApp</SelectItem>
-                            <SelectItem value="phone">Llamada telefonica</SelectItem>
+                            <SelectItem value="phone">Mensaje de texto</SelectItem>
                             <SelectItem value="email">Correo electronico</SelectItem>
                           </SelectContent>
                         </Select>
@@ -273,7 +278,7 @@ export function ContactSection() {
                         <FormItem>
                           <FormLabel className="font-sans">Numero de telefono</FormLabel>
                           <FormControl>
-                            <Input type="tel" placeholder="+52 123 456 7890" {...field} data-testid="input-phone" />
+                            <Input type="tel" placeholder="+1 (510) 000-0000" {...field} data-testid="input-phone" />
                           </FormControl>
                           <FormMessage />
                         </FormItem>
@@ -289,7 +294,7 @@ export function ContactSection() {
                         <FormItem>
                           <FormLabel className="font-sans">Numero de WhatsApp</FormLabel>
                           <FormControl>
-                            <Input type="tel" placeholder="+52 123 456 7890" {...field} data-testid="input-whatsapp" />
+                            <Input type="tel" placeholder="+1 (510) 000-0000" {...field} data-testid="input-whatsapp" />
                           </FormControl>
                           <FormMessage />
                         </FormItem>

@@ -23,7 +23,7 @@ export function FooterSection({ onAboutClick, onGalleryClick, onServicesClick, o
             </div>
             <p className="text-background/60 text-sm font-sans leading-relaxed max-w-xs">
               Esculpiendo Luz para el Espiritu.
-              Velas artesanales personalizadas hechas con amor en Mexico.
+              Velas artesanales personalizadas hechas con amor en Fremont, CA.
             </p>
           </div>
 
@@ -56,10 +56,10 @@ export function FooterSection({ onAboutClick, onGalleryClick, onServicesClick, o
               Servicios
             </h4>
             <ul className="space-y-2 text-background/50 text-sm font-sans">
-              <li>Arreglos Florales</li>
-              <li>Centros de Mesa</li>
+              <li>Bodas y Bautizos</li>
+              <li>Cumpleanos y Fiestas</li>
+              <li>Funerales y Memoriales</li>
               <li>Figurillas Esculturicas</li>
-              <li>Altares Espirituales</li>
               <li>Pedidos Personalizados</li>
             </ul>
           </div>

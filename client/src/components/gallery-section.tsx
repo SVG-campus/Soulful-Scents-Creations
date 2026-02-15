@@ -2,48 +2,28 @@ import { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { X } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import blueRose from "@assets/2026-01-08_12-52-21_000_1771124817169.png";
+import wineCandleSnow from "@assets/2026-01-04_19-53-59_000_1771124829285.png";
+import dragonEgg from "@assets/2026-02-13_20-23-20_000_1771124831782.jpeg";
+import bicycleCandle from "@assets/2026-01-08_12-51-48_000_1771124835387.jpeg";
+import wingsHeart from "@assets/2025-09-26_18-51-39_000_(2026-02-12T02_52_14.972)_1771124837551.jpeg";
+import pinkCandleSnow from "@assets/2026-01-04_19-21-59_000_1771124840054.png";
+import wingsHeartPink from "@assets/2025-09-26_18-51-39_000_1771124842316.jpeg";
+import pinkBallCandle from "@assets/2026-01-04_19-56-12_000_1771124844173.jpeg";
+import giftWrapped from "@assets/2025-10-24_19-04-39_000_1771124850639.png";
+import santaCandle from "@assets/2025-11-26_18-19-46_088_1771124852841.jpeg";
 
 const galleryItems = [
-  {
-    src: "/images/gallery-1.png",
-    title: "Angel Guardian",
-    category: "Figurillas",
-  },
-  {
-    src: "/images/gallery-2.png",
-    title: "Ramo de Rosas Rojas",
-    category: "Arreglos Florales",
-  },
-  {
-    src: "/images/gallery-3.png",
-    title: "Catrina Dia de Muertos",
-    category: "Edicion Especial",
-  },
-  {
-    src: "/images/gallery-4.png",
-    title: "Bouquet de Girasoles",
-    category: "Arreglos Florales",
-  },
-  {
-    src: "/images/gallery-5.png",
-    title: "Centro de Mesa Nupcial",
-    category: "Bodas",
-  },
-  {
-    src: "/images/gallery-6.png",
-    title: "Virgen de Guadalupe",
-    category: "Espiritual",
-  },
-  {
-    src: "/images/gallery-7.png",
-    title: "Altar Sagrado",
-    category: "Espiritual",
-  },
-  {
-    src: "/images/gallery-8.png",
-    title: "Bouquet de Lavanda",
-    category: "Arreglos Florales",
-  },
+  { src: blueRose, title: "Rosa Azul Personalizada", category: "Bautizos" },
+  { src: wingsHeartPink, title: "Corazon Alado R&M", category: "Bodas" },
+  { src: dragonEgg, title: "Dragon Escultorico", category: "Figurillas" },
+  { src: bicycleCandle, title: "Bicicleta con Flores", category: "Regalos" },
+  { src: wingsHeart, title: "Corazon Alado J&M", category: "Bodas" },
+  { src: pinkCandleSnow, title: "Copa Festiva Navidad", category: "Fiestas" },
+  { src: wineCandleSnow, title: "Copa Floral Invernal", category: "Celebraciones" },
+  { src: pinkBallCandle, title: "Copa Rosa Elegante", category: "Cumpleanos" },
+  { src: giftWrapped, title: "Vela Envuelta para Regalo", category: "Regalos" },
+  { src: santaCandle, title: "Santa Claus Navidad", category: "Navidad" },
 ];
 
 export function GallerySection() {
